@@ -12,11 +12,11 @@
 		"@excalidraw/excalidraw": "^0.18.1",
 		"@lunarisapp/exporter": "^0.0.1",
 		"@lunarisapp/plugin-sdk": "^0.10.0",
-		"react": "^19.2.8",
+		"react": "^19.3.1",
 		"y-excalidraw": "^2.0.12",
 		"y-protocols": "^1.0.7",
-		"yjs": "^13.6.32",
-		"zod": "^4.5.4"
+		"yjs": "^13.6.33",
+		"zod": "^4.6.7"
 	},
 	"overrides": {
 		"lodash-es": "^4.18.1",
@@ -24,11 +24,12 @@
 	},
 	"devDependencies": {
 		"@testing-library/react": "^16.3.3",
-		"@types/react": "^19.2.18",
-		"@types/react-dom": "^19.2.5",
-		"happy-dom": "^20.12.0",
+		"@types/react": "^19.3.3",
+		"@types/react-dom": "^19.3.0",
+		"happy-dom": "^20.14.6",
+		"react-dom": "^19.3.1",
 		"typescript": "^7.0.2",
-		"vite": "^8.2.2",
-		"vitest": "^4.1.11"
+		"vite": "^8.4.1",
+		"vitest": "^4.1.12"
 	}
 }

@@ -96,7 +96,13 @@ jobs:
       - run: bun install --frozen-lockfile
       - run: bun run test
       - run: bun run typecheck
-      - run: bun run build
+      - name: Build extension
+        run: |
+          # The SDK treats GITHUB_REF_NAME as a release tag.
+          if [[ "$GITHUB_REF_TYPE" != tag ]]; then
+            unset GITHUB_REF_NAME
+          fi
+          bun run build
       - name: Install artifact tooling
         working-directory: registry
         run: bun install --frozen-lockfile
